@@ -1,0 +1,10 @@
+{
+  "licenses": [
+    {
+      "key": "ACX-1234",
+      "email": "test@test.com",
+      "activated": true,
+      "device_id": "DEV-5k8quy9ws1"
+    }
+  ]
+}
